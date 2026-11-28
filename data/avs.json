@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-11-28T15:27:26.642Z",
+  "updated": "2026-11-28T23:38:27.971Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -229,17 +229,17 @@
       "height": 72,
       "weight": 200,
       "shoots": "R",
-      "status": "Out",
+      "status": "Injured Reserve",
       "injury": {
         "name": "Nathan MacKinnon",
-        "status": "Out",
+        "status": "Injured Reserve",
         "bodyPart": "Lower Body",
         "detail": null,
         "side": null,
         "returnDate": "2027-02-13",
-        "updated": "2026-11-21T20:30Z",
-        "shortComment": "MacKinnon (lower body) has been evaluated by a specialist and is expected to miss the next 12 weeks, Aarif Deen of Colorado Hockey Now reports Saturday.",
-        "longComment": "MacKinnon wouldn't be ready until mid-February if that timetable proves to be accurate. It can't be overstated how important MacKinnon is to the Avalanche. He finished each of the previous four regular seasons with over 110 points, and he was well on his way towards another elite campaign after scoring 10 goals and 30 points through 20 appearances. Brock Nelson and Nazem Kadri are serving as the Avalanche's top two centers while MacKinnon is unavailable."
+        "updated": "2026-11-28T18:52Z",
+        "shortComment": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
+        "longComment": "In a corresponding move, the Avalanche recalled goaltender Trent Miner from AHL Colorado. MacKinnon has missed the last five games and isn't expected to return until at least February. He has generated 10 goals, 30 points, 71 shots on net and 11 hits in 20 appearances this season."
       },
       "stats": {
         "gp": 20,
@@ -287,17 +287,17 @@
       "height": 75,
       "weight": 195,
       "shoots": "R",
-      "status": "Day-To-Day",
+      "status": "Out",
       "injury": {
         "name": "Martin Necas",
-        "status": "Day-To-Day",
+        "status": "Out",
         "bodyPart": "Upper Body",
         "detail": null,
         "side": null,
-        "returnDate": "2026-11-28",
-        "updated": "2026-11-28T14:08Z",
-        "shortComment": "day-to-day",
-        "longComment": "day-to-day"
+        "returnDate": "2026-12-01",
+        "updated": "2026-11-28T21:01Z",
+        "shortComment": "out",
+        "longComment": "out"
       },
       "stats": {
         "gp": 24,
@@ -653,6 +653,31 @@
         "gaa": 2.438584,
         "svPct": 0.907787,
         "shutouts": 2
+      }
+    },
+    {
+      "id": 8481529,
+      "name": "Trent Miner",
+      "number": 50,
+      "position": "G",
+      "group": "Goalie",
+      "letter": "",
+      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8481529.png",
+      "birthDate": "2001-02-05",
+      "birthPlace": "Brandon, MB, CAN",
+      "height": 73,
+      "weight": 185,
+      "shoots": "L",
+      "status": "Active",
+      "injury": null,
+      "stats": {
+        "gp": 0,
+        "wins": 0,
+        "losses": 0,
+        "otl": 0,
+        "gaa": null,
+        "svPct": null,
+        "shutouts": 0
       }
     },
     {
