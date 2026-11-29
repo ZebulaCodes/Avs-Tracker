@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-11-28T23:38:27.971Z",
+  "updated": "2026-11-29T07:19:23.987Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -20,11 +20,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 3,
+        "gp": 4,
         "goals": 0,
         "assists": 1,
         "points": 1,
-        "plusMinus": 1,
+        "plusMinus": 0,
         "pim": 0
       }
     },
@@ -41,18 +41,8 @@
       "height": 68,
       "weight": 173,
       "shoots": "R",
-      "status": "Injured Reserve",
-      "injury": {
-        "name": "Gavin Brindley",
-        "status": "Injured Reserve",
-        "bodyPart": "Concussion",
-        "detail": null,
-        "side": null,
-        "returnDate": "2026-12-08",
-        "updated": "2026-11-27T01:27Z",
-        "shortComment": "ir",
-        "longComment": "ir"
-      },
+      "status": "Active",
+      "injury": null,
       "stats": {
         "gp": 7,
         "goals": 0,
@@ -78,11 +68,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "goals": 3,
-        "assists": 12,
-        "points": 15,
-        "plusMinus": 0,
+        "assists": 14,
+        "points": 17,
+        "plusMinus": 1,
         "pim": 2
       }
     },
@@ -102,11 +92,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "goals": 5,
         "assists": 14,
         "points": 19,
-        "plusMinus": 0,
+        "plusMinus": -1,
         "pim": 24
       }
     },
@@ -126,11 +116,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
-        "goals": 5,
-        "assists": 5,
-        "points": 10,
-        "plusMinus": 4,
+        "gp": 26,
+        "goals": 6,
+        "assists": 6,
+        "points": 12,
+        "plusMinus": 6,
         "pim": 15
       }
     },
@@ -184,10 +174,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "goals": 9,
-        "assists": 6,
-        "points": 15,
+        "assists": 7,
+        "points": 16,
         "plusMinus": -2,
         "pim": 24
       }
@@ -208,11 +198,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
-        "goals": 17,
-        "assists": 8,
-        "points": 25,
-        "plusMinus": 18,
+        "gp": 26,
+        "goals": 18,
+        "assists": 9,
+        "points": 27,
+        "plusMinus": 21,
         "pim": 4
       }
     },
@@ -266,11 +256,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 3,
+        "gp": 4,
         "goals": 0,
         "assists": 0,
         "points": 0,
-        "plusMinus": 0,
+        "plusMinus": 1,
         "pim": 2
       }
     },
@@ -324,11 +314,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
-        "goals": 8,
-        "assists": 11,
-        "points": 19,
-        "plusMinus": 11,
+        "gp": 26,
+        "goals": 11,
+        "assists": 12,
+        "points": 23,
+        "plusMinus": 14,
         "pim": 10
       }
     },
@@ -348,11 +338,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 14,
+        "gp": 15,
         "goals": 1,
-        "assists": 3,
-        "points": 4,
-        "plusMinus": 2,
+        "assists": 4,
+        "points": 5,
+        "plusMinus": 4,
         "pim": 8
       }
     },
@@ -372,12 +362,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 19,
+        "gp": 20,
         "goals": 4,
         "assists": 4,
         "points": 8,
-        "plusMinus": -1,
-        "pim": 4
+        "plusMinus": -2,
+        "pim": 6
       }
     },
     {
@@ -396,10 +386,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
-        "goals": 7,
+        "gp": 26,
+        "goals": 8,
         "assists": 7,
-        "points": 14,
+        "points": 15,
         "plusMinus": 1,
         "pim": 6
       }
@@ -420,11 +410,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "goals": 3,
         "assists": 5,
         "points": 8,
-        "plusMinus": 9,
+        "plusMinus": 8,
         "pim": 29
       }
     },
@@ -444,11 +434,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "goals": 0,
-        "assists": 6,
-        "points": 6,
-        "plusMinus": 0,
+        "assists": 7,
+        "points": 7,
+        "plusMinus": 1,
         "pim": 12
       }
     },
@@ -468,11 +458,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 18,
+        "gp": 19,
         "goals": 0,
-        "assists": 2,
-        "points": 2,
-        "plusMinus": 0,
+        "assists": 3,
+        "points": 3,
+        "plusMinus": 1,
         "pim": 12
       }
     },
@@ -492,11 +482,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "goals": 0,
         "assists": 5,
         "points": 5,
-        "plusMinus": 3,
+        "plusMinus": 5,
         "pim": 14
       }
     },
@@ -516,7 +506,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 21,
+        "gp": 22,
         "goals": 5,
         "assists": 22,
         "points": 27,
@@ -540,12 +530,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 24,
+        "gp": 25,
         "goals": 0,
-        "assists": 10,
-        "points": 10,
-        "plusMinus": 15,
-        "pim": 6
+        "assists": 11,
+        "points": 11,
+        "plusMinus": 17,
+        "pim": 8
       }
     },
     {
@@ -622,11 +612,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 25,
+        "gp": 26,
         "goals": 10,
         "assists": 14,
         "points": 24,
-        "plusMinus": 18,
+        "plusMinus": 19,
         "pim": 10
       }
     },
@@ -696,12 +686,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 7,
-        "wins": 2,
+        "gp": 8,
+        "wins": 3,
         "losses": 3,
         "otl": 2,
-        "gaa": 3.381148,
-        "svPct": 0.882979,
+        "gaa": 3.331976,
+        "svPct": 0.885321,
         "shutouts": 1
       }
     }
