@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-02T15:05:22.840Z",
+  "updated": "2026-12-03T17:15:42.355Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -617,7 +617,7 @@
         "losses": 4,
         "otl": 1,
         "gaa": 2.468113,
-        "svPct": 0.906067,
+        "svPct": 0.90625,
         "shutouts": 2
       }
     },
