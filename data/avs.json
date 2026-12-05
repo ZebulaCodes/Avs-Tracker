@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-05T02:53:14.077Z",
+  "updated": "2026-12-05T11:51:07.351Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -537,8 +537,18 @@
       "height": 75,
       "weight": 218,
       "shoots": "R",
-      "status": "Active",
-      "injury": null,
+      "status": "Injured Reserve",
+      "injury": {
+        "name": "Josh Manson",
+        "status": "Injured Reserve",
+        "bodyPart": "Ankle",
+        "detail": null,
+        "side": "Left",
+        "returnDate": "2026-12-27",
+        "updated": "2026-11-09T22:18Z",
+        "shortComment": "ir",
+        "longComment": "ir"
+      },
       "stats": {
         "gp": 13,
         "goals": 1,
