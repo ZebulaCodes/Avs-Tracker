@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-05T20:25:20.630Z",
+  "updated": "2026-12-06T02:18:53.526Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -253,18 +253,8 @@
       "height": 75,
       "weight": 195,
       "shoots": "R",
-      "status": "Out",
-      "injury": {
-        "name": "Martin Necas",
-        "status": "Out",
-        "bodyPart": "Upper Body",
-        "detail": null,
-        "side": null,
-        "returnDate": "2026-12-08",
-        "updated": "2026-12-01T15:36Z",
-        "shortComment": "out",
-        "longComment": "out"
-      },
+      "status": "Active",
+      "injury": null,
       "stats": {
         "gp": 24,
         "goals": 11,
@@ -383,17 +373,17 @@
       "height": 72,
       "weight": 187,
       "shoots": "L",
-      "status": "Day-To-Day",
+      "status": "Out",
       "injury": {
         "name": "Fedor Svechkov",
-        "status": "Day-To-Day",
+        "status": "Out",
         "bodyPart": "Lower Body",
         "detail": null,
         "side": null,
-        "returnDate": "2026-12-05",
-        "updated": "2026-12-04T14:31Z",
-        "shortComment": "day-to-day",
-        "longComment": "day-to-day"
+        "returnDate": "2026-12-07",
+        "updated": "2026-12-05T23:39Z",
+        "shortComment": "out",
+        "longComment": "out"
       },
       "stats": {
         "gp": 27,
@@ -537,18 +527,8 @@
       "height": 75,
       "weight": 218,
       "shoots": "R",
-      "status": "Injured Reserve",
-      "injury": {
-        "name": "Josh Manson",
-        "status": "Injured Reserve",
-        "bodyPart": "Ankle",
-        "detail": null,
-        "side": "Left",
-        "returnDate": "2026-12-27",
-        "updated": "2026-11-09T22:18Z",
-        "shortComment": "ir",
-        "longComment": "ir"
-      },
+      "status": "Active",
+      "injury": null,
       "stats": {
         "gp": 13,
         "goals": 1,
@@ -619,8 +599,18 @@
       "height": 76,
       "weight": 225,
       "shoots": "L",
-      "status": "Active",
-      "injury": null,
+      "status": "Out",
+      "injury": {
+        "name": "Mackenzie Blackwood",
+        "status": "Out",
+        "bodyPart": "Ankle",
+        "detail": null,
+        "side": null,
+        "returnDate": "2026-12-14",
+        "updated": "2026-12-05T22:05Z",
+        "shortComment": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
+        "longComment": "Blackwood had been trying to manage an ankle issue, but the Avalanche will shut him down for a bit to give him some time to recover. Scott Wedgewood will handle most of the starting duties during Blackwood's absence, and Ilya Nabokov, who was recalled from AHL Colorado on Saturday, will serve as the backup."
+      },
       "stats": {
         "gp": 20,
         "wins": 14,
