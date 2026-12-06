@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-06T11:47:25.575Z",
+  "updated": "2026-12-06T20:26:36.189Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -373,17 +373,17 @@
       "height": 72,
       "weight": 187,
       "shoots": "L",
-      "status": "Out",
+      "status": "Day-To-Day",
       "injury": {
         "name": "Fedor Svechkov",
-        "status": "Out",
+        "status": "Day-To-Day",
         "bodyPart": "Lower Body",
         "detail": null,
         "side": null,
         "returnDate": "2026-12-07",
-        "updated": "2026-12-05T23:39Z",
-        "shortComment": "out",
-        "longComment": "out"
+        "updated": "2026-12-06T13:46Z",
+        "shortComment": "day-to-day",
+        "longComment": "day-to-day"
       },
       "stats": {
         "gp": 27,
