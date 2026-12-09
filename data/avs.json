@@ -1,33 +1,9 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-09T03:44:46.011Z",
+  "updated": "2026-12-09T20:48:40.133Z",
   "injuryFeedOk": true,
   "players": [
-    {
-      "id": 8481550,
-      "name": "Adam Beckman",
-      "number": 34,
-      "position": "L",
-      "group": "Forward",
-      "letter": "",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8481550.png",
-      "birthDate": "2001-05-10",
-      "birthPlace": "Saskatoon, SK, CAN",
-      "height": 74,
-      "weight": 192,
-      "shoots": "L",
-      "status": "Active",
-      "injury": null,
-      "stats": {
-        "gp": 8,
-        "goals": 1,
-        "assists": 1,
-        "points": 2,
-        "plusMinus": -1,
-        "pim": 6
-      }
-    },
     {
       "id": 8486171,
       "name": "T.J. Hughes",
@@ -44,11 +20,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 5,
         "assists": 15,
         "points": 20,
-        "plusMinus": 3,
+        "plusMinus": 2,
         "pim": 2
       }
     },
@@ -68,11 +44,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 9,
-        "assists": 15,
-        "points": 24,
-        "plusMinus": 5,
+        "assists": 16,
+        "points": 25,
+        "plusMinus": 3,
         "pim": 26
       }
     },
@@ -92,11 +68,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 6,
         "assists": 8,
         "points": 14,
-        "plusMinus": 6,
+        "plusMinus": 5,
         "pim": 19
       }
     },
@@ -150,11 +126,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 10,
         "assists": 11,
         "points": 21,
-        "plusMinus": 2,
+        "plusMinus": -1,
         "pim": 24
       }
     },
@@ -174,11 +150,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 20,
-        "assists": 10,
-        "points": 30,
-        "plusMinus": 24,
+        "assists": 11,
+        "points": 31,
+        "plusMinus": 23,
         "pim": 4
       }
     },
@@ -203,9 +179,9 @@
         "detail": null,
         "side": null,
         "returnDate": "2027-02-13",
-        "updated": "2026-11-28T18:52Z",
-        "shortComment": "MacKinnon (lower body) was placed on injured reserve Saturday, per the NHL media site.",
-        "longComment": "In a corresponding move, the Avalanche recalled goaltender Trent Miner from AHL Colorado. MacKinnon has missed the last five games and isn't expected to return until at least February. He has generated 10 goals, 30 points, 71 shots on net and 11 hits in 20 appearances this season."
+        "updated": "2026-12-09T16:02Z",
+        "shortComment": "MacKinnon (lower body) has begun skating without any gear, Evan Rawal of the Denver Gazette reports Wednesday.",
+        "longComment": "MacKinnon remains a ways off, and the team is in no hurry to rush him back, so his mid-February timeline likely remains in place for now. At this point, MacKinnon will miss the 100-point threshold for the first time since 2021-22, when he played in just 65 regular-season games and notched 88 points. Still, MacKinnon was generating 1.5 points per game prior to getting hurt and should be capable of producing at that level once back in the lineup."
       },
       "stats": {
         "gp": 20,
@@ -214,30 +190,6 @@
         "points": 30,
         "plusMinus": 6,
         "pim": 12
-      }
-    },
-    {
-      "id": 8482953,
-      "name": "Taylor Makar",
-      "number": 16,
-      "position": "L",
-      "group": "Forward",
-      "letter": "",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482953.png",
-      "birthDate": "2001-03-13",
-      "birthPlace": "Calgary, AB, CAN",
-      "height": 75,
-      "weight": 190,
-      "shoots": "L",
-      "status": "Active",
-      "injury": null,
-      "stats": {
-        "gp": 8,
-        "goals": 0,
-        "assists": 0,
-        "points": 0,
-        "plusMinus": 1,
-        "pim": 2
       }
     },
     {
@@ -256,11 +208,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 26,
-        "goals": 11,
+        "gp": 27,
+        "goals": 12,
         "assists": 19,
-        "points": 30,
-        "plusMinus": 15,
+        "points": 31,
+        "plusMinus": 12,
         "pim": 8
       }
     },
@@ -280,12 +232,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
-        "goals": 11,
+        "gp": 31,
+        "goals": 12,
         "assists": 14,
-        "points": 25,
-        "plusMinus": 17,
-        "pim": 10
+        "points": 26,
+        "plusMinus": 15,
+        "pim": 14
       }
     },
     {
@@ -304,11 +256,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 19,
+        "gp": 20,
         "goals": 2,
         "assists": 4,
         "points": 6,
-        "plusMinus": 6,
+        "plusMinus": 5,
         "pim": 8
       }
     },
@@ -328,7 +280,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 24,
+        "gp": 25,
         "goals": 4,
         "assists": 7,
         "points": 11,
@@ -352,7 +304,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 9,
         "assists": 7,
         "points": 16,
@@ -373,17 +325,17 @@
       "height": 72,
       "weight": 187,
       "shoots": "L",
-      "status": "Out",
+      "status": "Day-To-Day",
       "injury": {
         "name": "Fedor Svechkov",
-        "status": "Out",
+        "status": "Day-To-Day",
         "bodyPart": "Lower Body",
         "detail": null,
         "side": null,
         "returnDate": "2026-12-12",
-        "updated": "2026-12-09T00:47Z",
-        "shortComment": "out",
-        "longComment": "out"
+        "updated": "2026-12-09T14:33Z",
+        "shortComment": "day-to-day",
+        "longComment": "day-to-day"
       },
       "stats": {
         "gp": 27,
@@ -410,11 +362,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 1,
         "assists": 9,
         "points": 10,
-        "plusMinus": 4,
+        "plusMinus": 3,
         "pim": 14
       }
     },
@@ -434,7 +386,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 21,
+        "gp": 22,
         "goals": 0,
         "assists": 3,
         "points": 3,
@@ -458,11 +410,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 0,
         "assists": 6,
         "points": 6,
-        "plusMinus": 8,
+        "plusMinus": 7,
         "pim": 14
       }
     },
@@ -482,11 +434,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "goals": 7,
-        "assists": 23,
-        "points": 30,
-        "plusMinus": 9,
+        "assists": 24,
+        "points": 31,
+        "plusMinus": 7,
         "pim": 2
       }
     },
@@ -506,11 +458,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 29,
+        "gp": 30,
         "goals": 0,
-        "assists": 15,
-        "points": 15,
-        "plusMinus": 20,
+        "assists": 16,
+        "points": 16,
+        "plusMinus": 19,
         "pim": 8
       }
     },
@@ -588,11 +540,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 30,
+        "gp": 31,
         "goals": 10,
         "assists": 14,
         "points": 24,
-        "plusMinus": 22,
+        "plusMinus": 20,
         "pim": 10
       }
     },
@@ -647,12 +599,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 1,
+        "gp": 2,
         "wins": 1,
-        "losses": 0,
+        "losses": 1,
         "otl": 0,
-        "gaa": 0.923077,
-        "svPct": 0.964286,
+        "gaa": 2.412869,
+        "svPct": 0.886364,
         "shutouts": 0
       }
     },
@@ -669,8 +621,18 @@
       "height": 74,
       "weight": 201,
       "shoots": "L",
-      "status": "Active",
-      "injury": null,
+      "status": "Day-To-Day",
+      "injury": {
+        "name": "Scott Wedgewood",
+        "status": "Day-To-Day",
+        "bodyPart": "Lower Body",
+        "detail": "Not Specified",
+        "side": null,
+        "returnDate": "2026-12-12",
+        "updated": "2026-12-09T16:04Z",
+        "shortComment": "Head coach Jared Bednar said Wednesday that Wedgewood is considered day-to-day due to a lower-body injury, Evan Rawal of the Denver Gazette reports.",
+        "longComment": "Ilya Nabokov has drawn starts in each of Colorado's last two games after Wedgewood suffered a lower-body injury while warming up. It's not yet clear whether he'll be available for Saturday's game against Washington, but it at least doesn't appear as though he's facing a long-term absence."
+      },
       "stats": {
         "gp": 10,
         "wins": 5,
