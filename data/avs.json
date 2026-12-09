@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-08T18:14:24.189Z",
+  "updated": "2026-12-09T03:44:46.011Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -121,9 +121,9 @@
         "detail": null,
         "side": null,
         "returnDate": "2026-12-27",
-        "updated": "2026-12-01T17:38Z",
-        "shortComment": "L'Heureux (upper body) still has no timeline to return to the lineup but is \"skating regularly,\" according to head coach Jared Bednar, Corey Masisak of The Denver Post reports Tuesday.",
-        "longComment": "At this point, L'Heureux may not be back before the Christmas Break, though without a firm timeline it could be longer. Even once given the all-clear, the 23-year-old winger is far from a lock for the lineup on a nightly basis and may need to periodically serve as a healthy scratch."
+        "updated": "2026-12-08T18:51Z",
+        "shortComment": "L'Heureux was loaned to AHL Colorado on Tuesday for the purpose of conditioning.",
+        "longComment": "L'Heureux continues to work his way back from an upper-body injury, which has kept him out of game action since Oct. 10. With the announcement of his conditioning stint, there's a chance that he could return to the Avs' lineup within the next two weeks. Prior to going down, he posted an assist, six shots on net, a minus-1 rating and 10 hits over three appearances this season."
       },
       "stats": {
         "gp": 3,
@@ -373,17 +373,17 @@
       "height": 72,
       "weight": 187,
       "shoots": "L",
-      "status": "Day-To-Day",
+      "status": "Out",
       "injury": {
         "name": "Fedor Svechkov",
-        "status": "Day-To-Day",
+        "status": "Out",
         "bodyPart": "Lower Body",
         "detail": null,
         "side": null,
-        "returnDate": "2026-12-08",
-        "updated": "2026-12-08T14:11Z",
-        "shortComment": "day-to-day",
-        "longComment": "day-to-day"
+        "returnDate": "2026-12-12",
+        "updated": "2026-12-09T00:47Z",
+        "shortComment": "out",
+        "longComment": "out"
       },
       "stats": {
         "gp": 27,
@@ -535,9 +535,9 @@
         "detail": null,
         "side": "Left",
         "returnDate": "2026-12-27",
-        "updated": "2026-11-09T22:18Z",
-        "shortComment": "ir",
-        "longComment": "ir"
+        "updated": "2026-12-09T01:59Z",
+        "shortComment": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
+        "longComment": "Manson has been out since he got injured Oct. 28 versus the Devils. This update has him tracking to return right on time compared to the eight-week recovery period he was given. He will need to be activated from long-term injured reserve when ready to play."
       },
       "stats": {
         "gp": 13,
