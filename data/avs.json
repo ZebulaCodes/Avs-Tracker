@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-13T05:56:24.120Z",
+  "updated": "2026-12-13T21:25:32.517Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -26,30 +26,6 @@
         "points": 20,
         "plusMinus": 2,
         "pim": 2
-      }
-    },
-    {
-      "id": 8484497,
-      "name": "Maros Jedlicka",
-      "number": 55,
-      "position": "C",
-      "group": "Forward",
-      "letter": "",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8484497.png",
-      "birthDate": "2002-10-23",
-      "birthPlace": "Trnava, SVK",
-      "height": 74,
-      "weight": 194,
-      "shoots": "L",
-      "status": "Active",
-      "injury": null,
-      "stats": {
-        "gp": 1,
-        "goals": 0,
-        "assists": 0,
-        "points": 0,
-        "plusMinus": 0,
-        "pim": 0
       }
     },
     {
@@ -253,8 +229,18 @@
       "height": 76,
       "weight": 205,
       "shoots": "L",
-      "status": "Active",
-      "injury": null,
+      "status": "Day-To-Day",
+      "injury": {
+        "name": "Brock Nelson",
+        "status": "Day-To-Day",
+        "bodyPart": "Upper Body",
+        "detail": null,
+        "side": null,
+        "returnDate": "2026-12-14",
+        "updated": "2026-12-13T06:12Z",
+        "shortComment": "day-to-day",
+        "longComment": "day-to-day"
+      },
       "stats": {
         "gp": 32,
         "goals": 12,
