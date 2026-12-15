@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-14T13:57:17.402Z",
+  "updated": "2026-12-15T11:59:00.385Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -20,11 +20,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
+        "gp": 33,
         "goals": 5,
         "assists": 15,
         "points": 20,
-        "plusMinus": 2,
+        "plusMinus": 3,
         "pim": 2
       }
     },
@@ -44,10 +44,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
+        "gp": 33,
         "goals": 9,
-        "assists": 16,
-        "points": 25,
+        "assists": 17,
+        "points": 26,
         "plusMinus": 3,
         "pim": 26
       }
@@ -68,12 +68,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
+        "gp": 33,
         "goals": 6,
         "assists": 8,
         "points": 14,
         "plusMinus": 5,
-        "pim": 19
+        "pim": 21
       }
     },
     {
@@ -89,25 +89,15 @@
       "height": 71,
       "weight": 197,
       "shoots": "L",
-      "status": "Injured Reserve",
-      "injury": {
-        "name": "Zachary L'Heureux",
-        "status": "Injured Reserve",
-        "bodyPart": "Upper Body",
-        "detail": null,
-        "side": null,
-        "returnDate": "2026-12-27",
-        "updated": "2026-12-12T17:58Z",
-        "shortComment": "L'Heureux has returned from his conditioning stint with AHL Colorado, per Evan Rawal of the Denver Gazette.",
-        "longComment": "L'Heureux made one appearance with AHL Colorado during his conditioning stint, where he posted a plus-2 rating. The 23-year-old forward has appeared in three games with the Avalanche this season, recording an assist, a minus-1 rating, six shots on net and 10 hits. The Avalanche currently have a lot of moving pieces in their forward room given Nathan MacKinnon's (lower body) ramped up activity ahead of a potential return, so L'Heureux status will be closely monitored ahead of rejoining the NHL lineup."
-      },
+      "status": "Active",
+      "injury": null,
       "stats": {
-        "gp": 3,
+        "gp": 4,
         "goals": 0,
         "assists": 1,
         "points": 1,
         "plusMinus": -1,
-        "pim": 7
+        "pim": 9
       }
     },
     {
@@ -126,11 +116,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
+        "gp": 33,
         "goals": 10,
         "assists": 11,
         "points": 21,
-        "plusMinus": -2,
+        "plusMinus": -1,
         "pim": 26
       }
     },
@@ -150,12 +140,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
+        "gp": 33,
         "goals": 20,
-        "assists": 11,
-        "points": 31,
+        "assists": 12,
+        "points": 32,
         "plusMinus": 23,
-        "pim": 6
+        "pim": 8
       }
     },
     {
@@ -208,11 +198,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "goals": 12,
         "assists": 19,
         "points": 31,
-        "plusMinus": 11,
+        "plusMinus": 10,
         "pim": 8
       }
     },
@@ -229,23 +219,13 @@
       "height": 76,
       "weight": 205,
       "shoots": "L",
-      "status": "Day-To-Day",
-      "injury": {
-        "name": "Brock Nelson",
-        "status": "Day-To-Day",
-        "bodyPart": "Upper Body",
-        "detail": null,
-        "side": null,
-        "returnDate": "2026-12-14",
-        "updated": "2026-12-13T06:12Z",
-        "shortComment": "day-to-day",
-        "longComment": "day-to-day"
-      },
+      "status": "Active",
+      "injury": null,
       "stats": {
-        "gp": 32,
-        "goals": 12,
+        "gp": 33,
+        "goals": 13,
         "assists": 14,
-        "points": 26,
+        "points": 27,
         "plusMinus": 14,
         "pim": 14
       }
@@ -266,12 +246,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 21,
+        "gp": 22,
         "goals": 2,
         "assists": 4,
         "points": 6,
         "plusMinus": 5,
-        "pim": 8
+        "pim": 10
       }
     },
     {
@@ -290,7 +270,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 26,
+        "gp": 27,
         "goals": 4,
         "assists": 7,
         "points": 11,
@@ -314,7 +294,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
+        "gp": 33,
         "goals": 9,
         "assists": 7,
         "points": 16,
@@ -338,7 +318,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "goals": 3,
         "assists": 6,
         "points": 9,
@@ -362,7 +342,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
+        "gp": 33,
         "goals": 1,
         "assists": 9,
         "points": 10,
@@ -410,11 +390,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
+        "gp": 33,
         "goals": 0,
         "assists": 6,
         "points": 6,
-        "plusMinus": 7,
+        "plusMinus": 8,
         "pim": 14
       }
     },
@@ -434,10 +414,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 28,
+        "gp": 29,
         "goals": 7,
-        "assists": 24,
-        "points": 31,
+        "assists": 25,
+        "points": 32,
         "plusMinus": 6,
         "pim": 2
       }
@@ -458,11 +438,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 31,
+        "gp": 32,
         "goals": 0,
-        "assists": 16,
-        "points": 16,
-        "plusMinus": 18,
+        "assists": 17,
+        "points": 17,
+        "plusMinus": 19,
         "pim": 8
       }
     },
@@ -516,7 +496,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 6,
+        "gp": 7,
         "goals": 0,
         "assists": 0,
         "points": 0,
@@ -540,11 +520,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 32,
-        "goals": 10,
+        "gp": 33,
+        "goals": 11,
         "assists": 14,
-        "points": 24,
-        "plusMinus": 20,
+        "points": 25,
+        "plusMinus": 19,
         "pim": 12
       }
     },
@@ -568,7 +548,7 @@
         "bodyPart": "Ankle",
         "detail": null,
         "side": null,
-        "returnDate": "2026-12-14",
+        "returnDate": "2026-12-18",
         "updated": "2026-12-05T22:05Z",
         "shortComment": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
         "longComment": "Blackwood had been trying to manage an ankle issue, but the Avalanche will shut him down for a bit to give him some time to recover. Scott Wedgewood will handle most of the starting duties during Blackwood's absence, and Ilya Nabokov, who was recalled from AHL Colorado on Saturday, will serve as the backup."
@@ -624,12 +604,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 10,
+        "gp": 11,
         "wins": 5,
         "losses": 3,
-        "otl": 2,
-        "gaa": 2.927339,
-        "svPct": 0.895522,
+        "otl": 3,
+        "gaa": 2.926599,
+        "svPct": 0.891608,
         "shutouts": 2
       }
     }
