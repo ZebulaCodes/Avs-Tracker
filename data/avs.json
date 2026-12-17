@@ -1,33 +1,9 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-17T12:56:05.939Z",
+  "updated": "2026-12-17T19:42:40.821Z",
   "injuryFeedOk": true,
   "players": [
-    {
-      "id": 8486151,
-      "name": "Matthew DiMarsico",
-      "number": 14,
-      "position": "C",
-      "group": "Forward",
-      "letter": "",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8486151.png",
-      "birthDate": "2004-01-07",
-      "birthPlace": "Wexford, PA, USA",
-      "height": 72,
-      "weight": 181,
-      "shoots": "L",
-      "status": "Active",
-      "injury": null,
-      "stats": {
-        "gp": 1,
-        "goals": 0,
-        "assists": 1,
-        "points": 1,
-        "plusMinus": 0,
-        "pim": 0
-      }
-    },
     {
       "id": 8486171,
       "name": "T.J. Hughes",
@@ -582,10 +558,10 @@
         "bodyPart": "Ankle",
         "detail": null,
         "side": null,
-        "returnDate": "2026-12-18",
-        "updated": "2026-12-05T22:05Z",
-        "shortComment": "Blackwood (ankle) is expected to miss at least one week, per Corey Masisak of The Denver Post on Saturday.",
-        "longComment": "Blackwood had been trying to manage an ankle issue, but the Avalanche will shut him down for a bit to give him some time to recover. Scott Wedgewood will handle most of the starting duties during Blackwood's absence, and Ilya Nabokov, who was recalled from AHL Colorado on Saturday, will serve as the backup."
+        "returnDate": "2026-12-27",
+        "updated": "2026-12-17T14:35Z",
+        "shortComment": "out",
+        "longComment": "out"
       },
       "stats": {
         "gp": 20,
