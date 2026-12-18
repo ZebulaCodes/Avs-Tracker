@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-18T17:41:11.790Z",
+  "updated": "2026-12-18T21:55:32.946Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -580,12 +580,12 @@
         "name": "Mackenzie Blackwood",
         "status": "Out",
         "bodyPart": "Ankle",
-        "detail": null,
+        "detail": "Surgery",
         "side": null,
-        "returnDate": "2026-12-27",
-        "updated": "2026-12-17T14:35Z",
-        "shortComment": "out",
-        "longComment": "out"
+        "returnDate": "2027-01-02",
+        "updated": "2026-12-18T18:47Z",
+        "shortComment": "Blackwood (ankle) underwent a procedure Friday and is expected to miss multiple more weeks, Jesse Montano of Altitude Sports Radio reports.",
+        "longComment": "Blackwood has dealt with an ankle injury since early December, and while he was initially ruled out for at least a week, head coach Jared Bednar said Friday that the injury wasn't getting better, which led to the decision for the netminder to undergo surgery. Blackwood will likely be sidelined until at least early January following Friday's procedure, while Scott Wedgewood and Ilya Nabokov should continue to handle goaltending duties in the near future."
       },
       "stats": {
         "gp": 20,
