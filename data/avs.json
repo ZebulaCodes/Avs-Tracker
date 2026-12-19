@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-19T11:57:12.543Z",
+  "updated": "2026-12-19T16:58:38.695Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -146,30 +146,6 @@
         "points": 34,
         "plusMinus": 23,
         "pim": 8
-      }
-    },
-    {
-      "id": 8482763,
-      "name": "Fabian Lysell",
-      "number": 22,
-      "position": "R",
-      "group": "Forward",
-      "letter": "",
-      "headshot": "https://assets.nhle.com/mugs/nhl/20262027/COL/8482763.png",
-      "birthDate": "2003-01-19",
-      "birthPlace": "Gothenburg, SWE",
-      "height": 71,
-      "weight": 186,
-      "shoots": "R",
-      "status": "Active",
-      "injury": null,
-      "stats": {
-        "gp": 1,
-        "goals": 0,
-        "assists": 0,
-        "points": 0,
-        "plusMinus": 0,
-        "pim": 0
       }
     },
     {
