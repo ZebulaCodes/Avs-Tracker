@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-20T17:16:27.002Z",
+  "updated": "2026-12-20T21:31:47.145Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -161,18 +161,8 @@
       "height": 72,
       "weight": 200,
       "shoots": "R",
-      "status": "Injured Reserve",
-      "injury": {
-        "name": "Nathan MacKinnon",
-        "status": "Injured Reserve",
-        "bodyPart": "Lower Body",
-        "detail": null,
-        "side": null,
-        "returnDate": "2026-12-20",
-        "updated": "2026-12-15T20:25Z",
-        "shortComment": "MacKinnon (lower body) practiced Tuesday and is stringing together good days of progress, Jesse Montano of Altitude Sports Radio reports.",
-        "longComment": "MacKinnon might be ready for the 2027 Winter Classic against Utah on Dec. 31. The 31-year-old forward could return to the Avalanche lineup before the team's matchup against the Mammoth at Rice-Eccles Stadium in Salt Lake City. MacKinnon still has some boxes to check in his workouts on and off the ice before he receives clearance to be activated from the injured reserve list. MacKinnon has missed the last 13 games with a lower-body injury."
-      },
+      "status": "Active",
+      "injury": null,
       "stats": {
         "gp": 20,
         "goals": 10,
