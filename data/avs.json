@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-20T21:31:47.145Z",
+  "updated": "2026-12-21T05:29:52.272Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -20,11 +20,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 6,
-        "assists": 16,
-        "points": 22,
-        "plusMinus": 4,
+        "assists": 18,
+        "points": 24,
+        "plusMinus": 5,
         "pim": 4
       }
     },
@@ -44,10 +44,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
-        "goals": 9,
+        "gp": 36,
+        "goals": 10,
         "assists": 17,
-        "points": 26,
+        "points": 27,
         "plusMinus": 1,
         "pim": 30
       }
@@ -68,7 +68,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 7,
         "assists": 8,
         "points": 15,
@@ -92,11 +92,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 6,
-        "goals": 0,
+        "gp": 7,
+        "goals": 1,
         "assists": 1,
-        "points": 1,
-        "plusMinus": -1,
+        "points": 2,
+        "plusMinus": 0,
         "pim": 9
       }
     },
@@ -116,11 +116,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 10,
         "assists": 12,
         "points": 22,
-        "plusMinus": -4,
+        "plusMinus": -3,
         "pim": 28
       }
     },
@@ -140,7 +140,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 21,
         "assists": 13,
         "points": 34,
@@ -164,10 +164,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 20,
-        "goals": 10,
+        "gp": 21,
+        "goals": 12,
         "assists": 20,
-        "points": 30,
+        "points": 32,
         "plusMinus": 6,
         "pim": 12
       }
@@ -188,7 +188,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 31,
+        "gp": 32,
         "goals": 12,
         "assists": 21,
         "points": 33,
@@ -212,10 +212,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 13,
-        "assists": 15,
-        "points": 28,
+        "assists": 16,
+        "points": 29,
         "plusMinus": 14,
         "pim": 14
       }
@@ -270,10 +270,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 29,
+        "gp": 30,
         "goals": 7,
-        "assists": 7,
-        "points": 14,
+        "assists": 8,
+        "points": 15,
         "plusMinus": 0,
         "pim": 8
       }
@@ -294,11 +294,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 9,
         "assists": 9,
         "points": 18,
-        "plusMinus": 2,
+        "plusMinus": 1,
         "pim": 10
       }
     },
@@ -318,11 +318,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 31,
+        "gp": 32,
         "goals": 3,
         "assists": 6,
         "points": 9,
-        "plusMinus": 8,
+        "plusMinus": 7,
         "pim": 29
       }
     },
@@ -342,11 +342,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 1,
         "assists": 9,
         "points": 10,
-        "plusMinus": 2,
+        "plusMinus": 1,
         "pim": 14
       }
     },
@@ -390,11 +390,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 0,
         "assists": 7,
         "points": 7,
-        "plusMinus": 7,
+        "plusMinus": 5,
         "pim": 14
       }
     },
@@ -414,11 +414,11 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 31,
+        "gp": 32,
         "goals": 8,
-        "assists": 28,
-        "points": 36,
-        "plusMinus": 7,
+        "assists": 31,
+        "points": 39,
+        "plusMinus": 8,
         "pim": 4
       }
     },
@@ -438,10 +438,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 34,
-        "goals": 0,
+        "gp": 35,
+        "goals": 1,
         "assists": 17,
-        "points": 17,
+        "points": 18,
         "plusMinus": 18,
         "pim": 10
       }
@@ -496,10 +496,10 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 8,
+        "gp": 9,
         "goals": 0,
-        "assists": 0,
-        "points": 0,
+        "assists": 1,
+        "points": 1,
         "plusMinus": 0,
         "pim": 2
       }
@@ -520,7 +520,7 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 35,
+        "gp": 36,
         "goals": 12,
         "assists": 14,
         "points": 26,
@@ -579,12 +579,12 @@
       "status": "Active",
       "injury": null,
       "stats": {
-        "gp": 4,
-        "wins": 2,
+        "gp": 5,
+        "wins": 3,
         "losses": 2,
         "otl": 0,
-        "gaa": 2.496013,
-        "svPct": 0.90566,
+        "gaa": 2.795186,
+        "svPct": 0.89781,
         "shutouts": 0
       }
     },
