@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-26T17:38:54.640Z",
+  "updated": "2026-12-26T21:45:07.935Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -233,17 +233,17 @@
       "height": 72,
       "weight": 175,
       "shoots": "R",
-      "status": "Out",
+      "status": "Day-To-Day",
       "injury": {
         "name": "Logan O'Connor",
-        "status": "Out",
+        "status": "Day-To-Day",
         "bodyPart": "Upper Body",
         "detail": null,
         "side": null,
         "returnDate": "2026-12-27",
-        "updated": "2026-12-16T18:36Z",
-        "shortComment": "out",
-        "longComment": "out"
+        "updated": "2026-12-26T21:28Z",
+        "shortComment": "day-to-day",
+        "longComment": "day-to-day"
       },
       "stats": {
         "gp": 22,
@@ -467,9 +467,9 @@
         "detail": null,
         "side": "Left",
         "returnDate": "2026-12-31",
-        "updated": "2026-12-09T01:59Z",
-        "shortComment": "Manson (ankle) resumed skating Monday and could return to the lineup in late December, Evan Rawal of the Denver Gazette reports.",
-        "longComment": "Manson has been out since he got injured Oct. 28 versus the Devils. This update has him tracking to return right on time compared to the eight-week recovery period he was given. He will need to be activated from long-term injured reserve when ready to play."
+        "updated": "2026-12-26T21:38Z",
+        "shortComment": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
+        "longComment": "Manson has missed the last 23 games and didn't participate in Saturday's practice. It's unclear when he will be activated from long-term injured reserve, but he is getting close and has some control over when he feels ready to play. Manson has one goal, four points, 12 shots on net, 17 blocked shots and 28 hits in 13 appearances this season."
       },
       "stats": {
         "gp": 13,
