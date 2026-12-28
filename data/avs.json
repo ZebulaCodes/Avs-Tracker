@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-27T19:42:08.472Z",
+  "updated": "2026-12-28T01:01:26.931Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -233,17 +233,17 @@
       "height": 72,
       "weight": 175,
       "shoots": "R",
-      "status": "Day-To-Day",
+      "status": "Out",
       "injury": {
         "name": "Logan O'Connor",
-        "status": "Day-To-Day",
+        "status": "Out",
         "bodyPart": "Upper Body",
         "detail": null,
         "side": null,
-        "returnDate": "2026-12-27",
-        "updated": "2026-12-26T21:28Z",
-        "shortComment": "day-to-day",
-        "longComment": "day-to-day"
+        "returnDate": "2026-12-31",
+        "updated": "2026-12-27T21:26Z",
+        "shortComment": "out",
+        "longComment": "out"
       },
       "stats": {
         "gp": 22,
