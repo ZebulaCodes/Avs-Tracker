@@ -1,7 +1,7 @@
 {
   "team": "COL",
   "season": "20262027",
-  "updated": "2026-12-29T17:12:41.864Z",
+  "updated": "2026-12-29T23:31:26.312Z",
   "injuryFeedOk": true,
   "players": [
     {
@@ -459,18 +459,8 @@
       "height": 75,
       "weight": 218,
       "shoots": "R",
-      "status": "Injured Reserve",
-      "injury": {
-        "name": "Josh Manson",
-        "status": "Injured Reserve",
-        "bodyPart": "Ankle",
-        "detail": null,
-        "side": "Left",
-        "returnDate": "2026-12-31",
-        "updated": "2026-12-26T21:38Z",
-        "shortComment": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday.",
-        "longComment": "Manson has missed the last 23 games and didn't participate in Saturday's practice. It's unclear when he will be activated from long-term injured reserve, but he is getting close and has some control over when he feels ready to play. Manson has one goal, four points, 12 shots on net, 17 blocked shots and 28 hits in 13 appearances this season."
-      },
+      "status": "Active",
+      "injury": null,
       "stats": {
         "gp": 13,
         "goals": 1,
@@ -541,17 +531,17 @@
       "height": 76,
       "weight": 225,
       "shoots": "L",
-      "status": "Out",
+      "status": "Injured Reserve",
       "injury": {
         "name": "Mackenzie Blackwood",
-        "status": "Out",
+        "status": "Injured Reserve",
         "bodyPart": "Ankle",
         "detail": "Surgery",
         "side": null,
         "returnDate": "2027-01-16",
-        "updated": "2026-12-18T18:47Z",
-        "shortComment": "Blackwood (ankle) underwent a procedure Friday and is expected to miss multiple more weeks, Jesse Montano of Altitude Sports Radio reports.",
-        "longComment": "Blackwood has dealt with an ankle injury since early December, and while he was initially ruled out for at least a week, head coach Jared Bednar said Friday that the injury wasn't getting better, which led to the decision for the netminder to undergo surgery. Blackwood will likely be sidelined until at least early January following Friday's procedure, while Scott Wedgewood and Ilya Nabokov should continue to handle goaltending duties in the near future."
+        "updated": "2026-12-29T23:27Z",
+        "shortComment": "ir",
+        "longComment": "ir"
       },
       "stats": {
         "gp": 20,
